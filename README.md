@@ -1,0 +1,2 @@
+# repository
+cd  ai-academy
